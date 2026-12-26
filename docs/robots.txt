@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://windowside.rishinkalra.com/sitemap.xml
